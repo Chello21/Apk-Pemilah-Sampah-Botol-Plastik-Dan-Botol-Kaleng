@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download File</title>
+    <!-- SEO Best Practices -->
+    <meta name="description" content="Halaman download file aman melalui Google Drive.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Menggunakan font Nunito agar mirip dengan gaya modern Saweria -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Elemen Dekoratif Melayang (Neubrutalism Style) -->
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+    <div class="floating-shape shape-4"></div>
+
+    <div class="container">
+        <div class="card">
+            <div class="profile-img">
+                <!-- Avatar icon -->
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=FileDownload&backgroundColor=ffcb00"
+                    alt="Avatar File">
+            </div>
+            <h1>Download File</h1>
+            <p class="description">
+                Terima kasih atas dukungannya! 🌟<br> Silakan klik tombol di bawah ini untuk mengunduh file yang telah
+                disediakan melalui Google Drive.
+            </p>
+
+            <!-- Ganti URL href di bawah ini dengan link Google Drive Anda -->
+            <a href="https://drive.google.com/drive/folders/1ngcu9TebFKqPkgRdoJWo-pe7XgNh2ynW?usp=sharing"
+                target="_blank" class="btn-download" id="download-button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                    class="feather feather-download">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Sekarang</span>
+            </a>
+        </div>
+
+        <!-- TRASH_LAB AI User Guide Card -->
+        <div class="card guide-card">
+            <div class="guide-badge">📖 PANDUAN PENGGUNAAN</div>
+            <h2>TRASH_LAB AI Manual</h2>
+            <p class="guide-subtitle">Panduan lengkap pengoperasian sistem cerdas pemilah sampah otomatis berbasis AI &
+                IoT</p>
+
+            <div class="accordion">
+                <!-- Section 1 -->
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span class="step-num step-1">1</span>
+                        <span class="step-title">Persiapan Hardware</span>
+                        <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="alert-box alert-danger">
+                            <strong>⚠️ PENTING:</strong> Aplikasi akan <strong>CRASH (menutup sendiri)</strong> jika
+                            hardware berikut tidak tersambung ke laptop/komputer Anda!
+                        </div>
+                        <ul class="guide-list">
+                            <li>
+                                <span class="list-bullet">🔌</span>
+                                <div>Pastikan Arduino/ESP32 Anda sudah tertancap dan terbaca di port
+                                    <strong>"COM3"</strong>.</div>
+                            </li>
+                            <li>
+                                <span class="list-bullet">📸</span>
+                                <div>Pastikan Anda menghubungkan <strong>DUA KAMERA</strong> (misal: Webcam bawaan
+                                    laptop & Webcam USB tambahan).</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Section 2 -->
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span class="step-num step-2">2</span>
+                        <span class="step-title">Cara Membuka Aplikasi</span>
+                        <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="guide-list">
+                            <li>
+                                <span class="list-bullet">1️⃣</span>
+                                <div>Klik dua kali file <code>app.exe</code> untuk meluncurkan sistem.</div>
+                            </li>
+                            <li>
+                                <span class="list-bullet">⏳</span>
+                                <div>Tunggu beberapa detik hingga layar putih/hitam terbuka. <em>(Proses loading mungkin
+                                        agak lama karena aplikasi sedang memuat otak AI TensorFlow dan MediaPipe).</em>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="list-bullet">⌨️</span>
+                                <div>Setelah masuk, tekan tombol <strong>"ESC"</strong> di keyboard jika Anda ingin
+                                    keluar dari mode Fullscreen (layar penuh).</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Section 3 -->
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span class="step-num step-3">3</span>
+                        <span class="step-title">Panduan Gestur Jari</span>
+                        <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="alert-box alert-info">
+                            <strong>📷 Kamera 0 (Utama):</strong> Dikhususkan untuk membaca gestur jari Anda. Arahkan
+                            tangan Anda ke dalam kotak kuning <strong>"AREA GESTUR"</strong>.
+                        </div>
+                        <div class="gesture-grid">
+                            <div class="gesture-card card-pink">
+                                <div class="gesture-icon">🖐️➕🏾</div>
+                                <div class="gesture-name">Ganti Layout Kamera</div>
+                                <div class="gesture-desc">Tunjukkan <strong>9 jari</strong> ke kamera untuk menampilkan
+                                    feed kedua kamera secara bersamaan.</div>
+                            </div>
+                            <div class="gesture-card card-teal">
+                                <div class="gesture-icon">🖐️ ➡️ ✌️</div>
+                                <div class="gesture-name">Keluar Aplikasi (Exit)</div>
+                                <div class="gesture-desc">Tunjukkan <strong>3 jari</strong>, tunggu konfirmasi di layar
+                                    (3 detik), lalu tunjukkan <strong>2 jari (V/Peace)</strong> untuk menutup aplikasi.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 4 -->
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span class="step-num step-4">4</span>
+                        <span class="step-title">Cara Kerja Pemilahan</span>
+                        <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="guide-list">
+                            <li>
+                                <span class="list-bullet">1️⃣</span>
+                                <div>Tekan tombol kuning bertuliskan <strong>"MULAI AUTO SCAN"</strong> pada menu utama.
+                                </div>
+                            </li>
+                            <li>
+                                <span class="list-bullet">2️⃣</span>
+                                <div>Letakkan botol atau kaleng di depan <strong>Kamera 1</strong> (kamera pendeteksi
+                                    sampah).</div>
+                            </li>
+                            <li>
+                                <span class="list-bullet">3️⃣</span>
+                                <div>Kecerdasan Buatan (AI) akan secara instan menganalisis jenis sampah tersebut:</div>
+                            </li>
+                        </ul>
+                        <div class="sorting-options">
+                            <div class="sort-item item-bottle">
+                                <span class="sort-emoji">🍾</span>
+                                <div><strong>BOTOL:</strong> Servo Arduino akan bergerak otomatis ke wadah botol.</div>
+                            </div>
+                            <div class="sort-item item-can">
+                                <span class="sort-emoji">🥫</span>
+                                <div><strong>KALENG:</strong> Servo akan bergerak otomatis ke wadah kaleng.</div>
+                            </div>
+                            <div class="sort-item item-unknown">
+                                <span class="sort-emoji">🚨</span>
+                                <div><strong>TIDAK DIKENAL:</strong> Lampu alarm akan menyala dan servo tetap diam.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 5 -->
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span class="step-num step-5">5</span>
+                        <span class="step-title">Solusi Jika Error</span>
+                        <svg class="chevron" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="guide-list">
+                            <li>
+                                <span class="list-bullet">⚠️</span>
+                                <div><strong>Aplikasi langsung crash/tutup:</strong> Pastikan file
+                                    <code>model_sampah.h5</code>, <code>classes.txt</code>, dan
+                                    <code>hand_landmarker.task</code> berada di satu folder yang sama dengan file
+                                    <code>app.exe</code>.</div>
+                            </li>
+                            <li>
+                                <span class="list-bullet">📸</span>
+                                <div><strong>Kamera blank / hitam:</strong> Hubungkan ulang (cabut & colok) kabel USB
+                                    webcam Anda, lalu jalankan kembali aplikasi.</div>
+                            </li>
+                            <li>
+                                <span class="list-bullet">🔌</span>
+                                <div><strong>Servo tidak bergerak:</strong> Cek koneksi kabel fisik Arduino Anda dan
+                                    pastikan port COM terbaca sebagai <strong>COM3</strong> di sistem komputer.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Dibuat dengan 💖</p>
+        </div>
+    </div>
+
+    <!-- Accordion JavaScript Logic -->
+    <script>
+        function toggleAccordion(button) {
+            const item = button.parentElement;
+            const content = item.querySelector('.accordion-content');
+            const isOpen = item.classList.contains('active');
+
+            // Close all accordion items for accordion effect
+            document.querySelectorAll('.accordion-item').forEach(el => {
+                el.classList.remove('active');
+                el.querySelector('.accordion-content').style.maxHeight = null;
+            });
+
+            // If the item wasn't open, open it with smooth transition height
+            if (!isOpen) {
+                item.classList.add('active');
+                content.style.maxHeight = content.scrollHeight + "px";
+            }
+        }
+
+        // Open the first item by default to invite user interaction
+        window.addEventListener('DOMContentLoaded', () => {
+            const firstHeader = document.querySelector('.accordion-header');
+            if (firstHeader) {
+                toggleAccordion(firstHeader);
+            }
+        });
+    </script>
+</body>
+
+</html>
